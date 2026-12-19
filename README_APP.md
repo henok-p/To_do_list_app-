@@ -1,6 +1,19 @@
 # Daylist - Daily Planner Todo App
 
-A beautiful and functional todo app built with Flutter, matching the Figma design provided.
+## AI Usage - Justification
+
+AI was used to write this readme file - for efficient time use.
+
+AI was used to write some code in the widgets - for better quality code.
+
+AI was used to debug and fix syntax errors during review - to fix bugs I didn't understand.
+
+AI was used to consult while I was building the app, specifically it was used to search through the documentation and find best practices.
+
+## 🎥 Demo Video
+
+Watch the app in action: [Loom Video Demo](https://www.loom.com/share/65f300514ce447c3a417063f8e1afbb2)
+
 
 ## ✅ Completed Implementation
 
@@ -112,9 +125,5 @@ flutter build apk --release
 - Keyboard scrolling works correctly on New Task screen
 - Design matches Figma mockup provided
 - **Undo feature**: 4-second window to restore deleted tasks via SnackBar
-
-## 🎥 Demo Video
-
-Watch the app in action: [Loom Video Demo](https://www.loom.com/share/65f300514ce447c3a417063f8e1afbb2)
 
 Built following the 8-hour build guide with all features complete.
